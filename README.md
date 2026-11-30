@@ -11,14 +11,14 @@ in warm golden light against a clean, simple background.
 
 ## How it works
 
-`index.js` (Node.js, no external dependencies) copies the bundled image
+`main.py` (Python 3, standard library only) copies the bundled image
 (`cat.jpg`, 1024×1024) to `$OUTPUT_DIR/entry.png` (default `/output`).
 
 ## Run
 
 ```sh
-node index.js
-# or: OUTPUT_DIR=/tmp/out node index.js
+python3 main.py
+# or: OUTPUT_DIR=/tmp/out python3 main.py
 ```
 
 ## License
